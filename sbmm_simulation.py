@@ -23,7 +23,7 @@ Course concepts demonstrated
 ----------------------------
   * Degree distribution
   * Clustering coefficient
-  * Betweenness centrality
+  * Betweenness centrality.
   * Average shortest path length / small-world property
   * Community detection (Louvain) and modularity
 
